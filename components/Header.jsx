@@ -24,14 +24,14 @@ const Header = () => {
     whileInView={{y: 0, opacity: 1}}
     transition={{duration: 0.8, delay: 0.5}}
     className='text-3xl sm:text-6xl lg:text-[66px] font-Ovo'>
-        Fullstack Web Developer Based in Pune.</motion.h1>
+        Full-Stack Developer based in Pune.</motion.h1>
 
         <motion.p
         initial={{opacity: 0}}
         whileInView={{opacity: 1}}
         transition={{duration: 0.6, delay: 0.7}}
         className='max-w-2xl mx-auto font-Ovo'>
-        Skilled in designing and developing full-stack web solutions with modern technologies.
+        I specialize in building production-grade web applications using the MERN stack and Next.js, with a strong focus on secure, responsive, and SEO-optimized experiences.
         </motion.p>
 
         <div className='flex flex-col sm:flex-row items-center gap-4 mt-4'>
@@ -40,7 +40,7 @@ const Header = () => {
             whileInView={{y: 0, opacity: 1}}
             transition={{duration: 0.6, delay: 1}}
             href="#contact"
-            className='px-10 py-3 border border-white rounded-full bg-black text-white flex items-center gap-2 dark:bg-transparent'
+            className='px-10 py-3 border border-white rounded-full bg-black text-white flex items-center gap-2 hover:bg-gray-900 transition-all shadow-[0_4px_14px_0_rgb(0,0,0,0.39)] hover:shadow-[0_6px_20px_rgba(255,255,255,0.23)] hover:-translate-y-1 dark:bg-transparent dark:hover:bg-white/10 dark:shadow-[0_4px_14px_0_rgba(255,255,255,0.1)]'
             >Contact me <Image src={assets.right_arrow_white} alt='' className='w-4'/></motion.a>
 
             <motion.a 
@@ -48,7 +48,7 @@ const Header = () => {
             whileInView={{y: 0, opacity: 1}}
             transition={{duration: 0.6, delay: 1.2}}
             href="/Kshitij_Pharande_Resume.pdf" download 
-            className='px-10 py-3 border rounded-full border-gray-500 flex items-center gap-2 bg-white dark:text-black'>
+            className='px-10 py-3 border rounded-full border-gray-500 flex items-center gap-2 bg-white text-black hover:bg-gray-100 transition-all shadow-md hover:shadow-lg hover:-translate-y-1 dark:text-black'>
                 My Resume <Image src={assets.download_icon} alt='' className='w-4'/></motion.a>
         </div>
     </div>

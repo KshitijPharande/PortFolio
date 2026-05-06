@@ -1,7 +1,7 @@
 import { Outfit, Ovo } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next"
-
+import { ThemeProvider } from "./ThemeContext";
 const outfit = Outfit({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -24,10 +24,12 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon_logo.svg" type="image/svg+xml" />
       </head>
       <body
-        className={`${outfit.className} ${ovo.className} antialiased leading-8 overflow-x-hidden dark:bg-darkTheme dark:text-white`}
+        className={`${outfit.className} ${ovo.className} antialiased leading-8 overflow-x-hidden dark:bg-darkTheme dark:text-white transition-colors duration-300`}
       >
-        {children}
-        <Analytics/>
+        <ThemeProvider>
+          {children}
+          <Analytics/>
+        </ThemeProvider>
       </body>
     </html>
   );

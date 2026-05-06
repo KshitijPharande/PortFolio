@@ -84,37 +84,47 @@ export const assets = {
 
 export const workData = [
     {
-        title: 'Lynk Digital',
-        description: 'Professional Digital Agency Website',
+        title: 'Khajina.com',
+        description: "Children's Book E-Commerce Platform",
         bgImage: '/work-0.png',
-        link: 'https://www.lynkdigital.co.in/'
-    },
-
-    {
-        title: 'Columbus Tours',
-        description: 'Travel and Tour Company Website',
-        bgImage: '/work-1.png',
-        link: 'https://www.columbustours.in/',
+        link: 'https://khajina.com'
     },
     {
-        title: 'ZyberWeave',
-        description: 'Professional Company Website',
-        bgImage: '/work-2.png',
-        link: 'https://www.zyberweave.com/'
-    },
-    {
-        title: 'Smart Gains',
-        description: 'Professional Company Website',
-        bgImage: '/work-3.png',
-        link: 'https://www.smartgains.co.in/'
-    },
-     {
-        title: 'YCIS Digital Locker',
-        description: 'Digital Locker for College Students to upload Documents',
+        title: 'YCISLocker',
+        description: 'Secure College Document Storage System',
         bgImage: '/work-4.png',
         link: 'https://www.ycislocker.space/'
     },
-    
+    {
+        title: 'Smart Gains',
+        description: 'SEBI-registered Share Broker Website',
+        bgImage: '/work-3.png',
+        link: 'https://www.smartgains.co.in/'
+    },
+    {
+        title: 'Columbus Tours',
+        description: 'Travel and Tourism Booking Website',
+        bgImage: '/work-1.png',
+        link: 'https://www.columbustours.in/'
+    },
+    {
+        title: 'SKPhysioFit',
+        description: 'Healthcare Clinic & Appointment Booking',
+        bgImage: '/work-2.png',
+        link: 'https://skphysiofit.com'
+    },
+    {
+        title: 'Rainostora',
+        description: 'B2B Environmental Consultancy Website',
+        bgImage: '/work-0.png',
+        link: 'https://rainostora.com'
+    },
+    {
+        title: 'OneCartIndia',
+        description: 'Multi-category National E-commerce',
+        bgImage: '/work-1.png',
+        link: 'https://onecartindia.com'
+    }
 ];
 
 export const personalProjectData = [
@@ -140,8 +150,8 @@ export const personalProjectData = [
         link: 'https://gemini-clone-blue-eight.vercel.app/'
     },
     {
-        title: 'Healsync',
-        description: 'A Full stack Site for Hospital Management.',
+        title: 'HealSync',
+        description: 'A Full Stack Healthcare Appointment Portal.',
         TechStack: 'Next.js, Node.js, MongoDB, Tailwind CSS, JWT',
         bgImage: '/personal-4.png',
         link: 'https://heal-sync-rosy.vercel.app/'

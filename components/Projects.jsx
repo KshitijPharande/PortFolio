@@ -2,8 +2,10 @@ import { assets, personalProjectData } from '@/assets/assets'
 import Image from 'next/image'
 import React, { useState } from 'react'
 import { motion } from "framer-motion"
+import { useTheme } from '@/app/ThemeContext'
 
-const Projects = ({ isDarkMode }) => {
+const Projects = () => {
+    const { isDarkMode } = useTheme()
     const [visibleProjects, setVisibleProjects] = useState(4); // Initially show 4 projects
     const [showMore, setShowMore] = useState(false); // State to toggle Show More/Show Less
 
@@ -64,7 +66,7 @@ const Projects = ({ isDarkMode }) => {
                         <motion.div
                             whileHover={{ scale: 1.05 }}
                             transition={{ duration: 0.3 }}
-                            className='aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group'
+                            className='aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group hover:shadow-[0_0_25px_rgba(168,85,247,0.3)] transition-shadow duration-300'
                             style={{ backgroundImage: `url(${project.bgImage})` }}
                         >
                             <div className='bg-white w-10/12 rounded-md absolute bottom-5 left-1/2 -translate-x-1/2 py-3 px-5 flex items-center justify-between duration-500 group-hover:bottom-7'>
@@ -117,7 +119,7 @@ const Projects = ({ isDarkMode }) => {
                             <motion.div
                                 whileHover={{ scale: 1.05 }}
                                 transition={{ duration: 0.3 }}
-                                className='aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group'
+                                className='aspect-square bg-no-repeat bg-cover bg-center rounded-lg relative cursor-pointer group hover:shadow-[0_0_25px_rgba(168,85,247,0.3)] transition-shadow duration-300'
                                 style={{ backgroundImage: `url(${project.bgImage})` }}
                             >
                                 <div className='bg-white w-10/12 rounded-md absolute bottom-5 left-1/2 -translate-x-1/2 py-3 px-5 flex items-center justify-between duration-500 group-hover:bottom-7'>

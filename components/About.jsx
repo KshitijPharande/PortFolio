@@ -1,9 +1,11 @@
 import { assets, infoList, toolsData } from '@/assets/assets'
 import Image from 'next/image'
 import React from 'react'
-import { motion } from "motion/react"
+import { motion } from "framer-motion"
+import { useTheme } from '@/app/ThemeContext'
 
-const About = ({isDarkMode}) => {
+const About = () => {
+  const { isDarkMode } = useTheme()
   return (
     <motion.div id='about' className='w-full px-[12%] py-10 scroll-mt-20'
     initial={{opacity: 0}}
@@ -42,7 +44,7 @@ const About = ({isDarkMode}) => {
             transition={{duration: 0.6, delay: 0.8}}
             className='flex-1'>
                 <p className='mb-10 max-w-2xl font-Ovo'
-                >I am an experienced Full Stack Developer with professional expertise in the field. Throughout my career, I have had the privilege of collaborating with prestigious organizations, contributing to their success and growth.</p>
+                >Results-driven Full-Stack Developer with 1.5+ years of hands-on experience designing, building, and deploying 15+ production-grade web applications. I am a Certified Ethical Hacker (CEH) with a strong foundation in the MERN stack and Next.js, committed to delivering SEO-optimized, secure, and responsive digital solutions.</p>
 
                 <motion.ul
                 initial={{opacity: 0}}
